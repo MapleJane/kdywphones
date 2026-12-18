@@ -100,7 +100,7 @@ public class RunnerApp implements App {
 		try {
 			var mc = net.minecraft.client.MinecraftClient.getInstance();
 			if (mc.player != null) {
-				net.minecraft.client.gui.PlayerSkinDrawer.draw(c, mc.player.getSkinTextures(), x, y, size);
+				net.minecraft.client.gui.PlayerSkinDrawer.draw(c, mc.player.getSkin(), x, y, size);
 				return;
 			}
 		} catch (Throwable ignored) {}
