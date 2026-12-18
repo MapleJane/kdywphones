@@ -52,7 +52,7 @@ public final class Messaging {
 		unread.add(sender);
 		MinecraftClient mc = MinecraftClient.getInstance();
 		if (mc.player != null) mc.player.sendMessage(Text.literal("\u00A7a\u2709 " + sender + "\u00A7f: " + body), true);
-		mc.getSoundManager().play(PositionedSoundInstance.master(SoundEvents.ENTITY_EXPERIENCE_ORB_PICKUP, 1.4f));
+		mc.getSoundManager().play(PositionedSoundInstance.ui(SoundEvents.ENTITY_EXPERIENCE_ORB_PICKUP, 1.4f));
 		return false;
 	}
 }
